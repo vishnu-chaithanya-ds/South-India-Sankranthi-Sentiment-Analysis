@@ -1,0 +1,28 @@
+{
+    "observations": [
+        {
+            "state": "Andhra Pradesh",
+            "region": "Guntur",
+            "source": "Google News",
+            "category": "Agriculture",
+            "text": "Sample observation: Local agricultural market reports indicate activity in rice and chilli markets.",
+            "date": "2026-12-04"
+        },
+        {
+            "state": "Telangana",
+            "region": "Warangal",
+            "source": "YouTube",
+            "category": "Cultural",
+            "text": "Sample observation: Local discussions about Sankranti celebrations and festival preparations.",
+            "date": "2026-12-04"
+        },
+        {
+            "state": "Tamil Nadu",
+            "region": "Thanjavur",
+            "source": "Google News",
+            "category": "Harvesting",
+            "text": "Sample observation: Agricultural reports discussing rice harvesting and Pongal preparations.",
+            "date": "2026-12-04"
+        }
+    ]
+}
